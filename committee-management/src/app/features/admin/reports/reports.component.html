@@ -1,0 +1,165 @@
+<div class="reports-container">
+  <!-- Header -->
+  <div class="reports-header">
+    <div>
+      <h1 class="page-title">Reports & Analytics</h1>
+      <p class="page-subtitle">Visual insights into committee activities and metrics</p>
+    </div>
+    <div class="export-buttons">
+      <button class="btn btn-secondary export-btn" (click)="exportPDF()">
+        <i class="icon-pdf"></i> Export PDF
+      </button>
+      <button class="btn btn-secondary export-btn" (click)="exportExcel()">
+        <i class="icon-excel"></i> Export Excel
+      </button>
+    </div>
+  </div>
+
+  <!-- Filter Bar -->
+  <div class="filter-bar">
+    <div class="filter-group">
+      <label>Committee</label>
+      <select [(ngModel)]="selectedCommittee" (change)="onCommitteeChange(selectedCommittee)" class="filter-select">
+        <option value="all">All Committees</option>
+        <option *ngFor="let committee of committees" [value]="committee.id">
+          {{ committee.name }}
+        </option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label>Start Date</label>
+      <input type="date" [(ngModel)]="dateRangeStart" (change)="onDateChange()" class="filter-input" />
+    </div>
+
+    <div class="filter-group">
+      <label>End Date</label>
+      <input type="date" [(ngModel)]="dateRangeEnd" (change)="onDateChange()" class="filter-input" />
+    </div>
+
+    <div class="filter-group">
+      <label>Report Type</label>
+      <div class="radio-group">
+        <input type="radio" id="overview" name="reportType" value="overview" [(ngModel)]="reportType" (change)="onReportTypeChange('overview')" />
+        <label for="overview">Overview</label>
+        <input type="radio" id="detailed" name="reportType" value="detailed" [(ngModel)]="reportType" (change)="onReportTypeChange('detailed')" />
+        <label for="detailed">Detailed</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading State -->
+  <div *ngIf="loading" class="loading-state">
+    <div class="spinner"></div>
+    <p>Loading reports...</p>
+  </div>
+
+  <!-- Charts Grid -->
+  <div *ngIf="!loading" class="charts-grid">
+    <!-- Meeting Frequency Chart -->
+    <div class="chart-container" [style.animation]="'slideInUp 0.6s ease-out'">
+      <h3 class="chart-title">Meeting Frequency (6 Months)</h3>
+      <canvas
+        baseChart
+        #meetingChart="base-chart"
+        [data]="meetingChartData"
+        [options]="meetingChartOptions"
+        type="bar"
+        [plugins]="[]"
+      ></canvas>
+    </div>
+
+    <!-- Attendance Rate Chart -->
+    <div class="chart-container" [style.animation]="'slideInUp 0.6s ease-out 0.1s backwards'">
+      <h3 class="chart-title">Attendance Rate</h3>
+      <canvas
+        baseChart
+        #attendanceChart="base-chart"
+        [data]="attendanceChartData"
+        [options]="attendanceChartOptions"
+        type="doughnut"
+        [plugins]="[]"
+      ></canvas>
+    </div>
+
+    <!-- Task Completion Chart -->
+    <div class="chart-container" [style.animation]="'slideInUp 0.6s ease-out 0.2s backwards'">
+      <h3 class="chart-title">Task Completion Rate by Committee</h3>
+      <canvas
+        baseChart
+        #taskChart="base-chart"
+        [data]="taskChartData"
+        [options]="taskChartOptions"
+        type="bar"
+        [plugins]="[]"
+      ></canvas>
+    </div>
+
+    <!-- Member Activity Chart -->
+    <div class="chart-container" [style.animation]="'slideInUp 0.6s ease-out 0.3s backwards'">
+      <h3 class="chart-title">Member Activity Trend</h3>
+      <canvas
+        baseChart
+        #activityChart="base-chart"
+        [data]="activityChartData"
+        [options]="activityChartOptions"
+        type="line"
+        [plugins]="[]"
+      ></canvas>
+    </div>
+  </div>
+
+  <!-- Summary Table -->
+  <div *ngIf="!loading" class="summary-section">
+    <h2 class="section-title">Summary Table</h2>
+    
+    <div *ngIf="summaryData.length === 0" class="empty-state">
+      <i class="icon-empty"></i>
+      <p>No data available for the selected filters</p>
+    </div>
+
+    <table *ngIf="summaryData.length > 0" class="summary-table">
+      <thead>
+        <tr>
+          <th (click)="sortTable('committee')" class="sortable">
+            Committee {{ getSortIndicator('committee') }}
+          </th>
+          <th (click)="sortTable('meetingsHeld')" class="sortable">
+            Meetings Held {{ getSortIndicator('meetingsHeld') }}
+          </th>
+          <th (click)="sortTable('avgAttendance')" class="sortable">
+            Avg Attendance % {{ getSortIndicator('avgAttendance') }}
+          </th>
+          <th (click)="sortTable('tasksAssigned')" class="sortable">
+            Tasks Assigned {{ getSortIndicator('tasksAssigned') }}
+          </th>
+          <th (click)="sortTable('tasksCompleted')" class="sortable">
+            Tasks Completed {{ getSortIndicator('tasksCompleted') }}
+          </th>
+          <th (click)="sortTable('completionRate')" class="sortable">
+            Completion Rate % {{ getSortIndicator('completionRate') }}
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let row of summaryData; let i = index" [style.animation]="'fadeIn 0.5s ease-out ' + (i * 50) + 'ms'">
+          <td class="committee-cell">{{ row.committee }}</td>
+          <td class="number-cell">{{ row.meetingsHeld }}</td>
+          <td class="number-cell">
+            <span class="attendance-badge" [ngClass]="{ high: row.avgAttendance >= 80, medium: row.avgAttendance >= 60, low: row.avgAttendance < 60 }">
+              {{ row.avgAttendance }}%
+            </span>
+          </td>
+          <td class="number-cell">{{ row.tasksAssigned }}</td>
+          <td class="number-cell">{{ row.tasksCompleted }}</td>
+          <td class="number-cell">
+            <div class="progress-bar">
+              <div class="progress-fill" [style.width.%]="row.completionRate"></div>
+            </div>
+            <span class="progress-text">{{ row.completionRate }}%</span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

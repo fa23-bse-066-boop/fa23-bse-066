@@ -1,0 +1,31 @@
+<div class="page-header">
+  <!-- Breadcrumb Navigation -->
+  <div class="breadcrumb-container" *ngIf="breadcrumbs.length > 0">
+    <button class="breadcrumb-item" (click)="goHome()" type="button">
+      <i class="icon-home"></i> Home
+    </button>
+    <span class="breadcrumb-separator">/</span>
+    <button
+      *ngFor="let crumb of breadcrumbs; let last = last"
+      class="breadcrumb-item"
+      [class.active]="last"
+      (click)="navigateTo(crumb.route)"
+      type="button"
+    >
+      {{ crumb.label }}
+    </button>
+  </div>
+
+  <!-- Title and Subtitle -->
+  <div class="header-content">
+    <div class="header-titles">
+      <h1 class="page-title" *ngIf="title">{{ title }}</h1>
+      <p class="page-subtitle" *ngIf="subtitle">{{ subtitle }}</p>
+    </div>
+
+    <!-- Action Buttons Slot -->
+    <div class="header-actions">
+      <ng-content></ng-content>
+    </div>
+  </div>
+</div>

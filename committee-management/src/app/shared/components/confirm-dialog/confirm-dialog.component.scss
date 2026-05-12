@@ -1,0 +1,147 @@
+.confirm-dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+  backdrop-filter: blur(4px);
+}
+
+@keyframes fadeInOut {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+// Dialog Box
+.confirm-dialog {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(23, 37, 63, 0.95));
+  border: 1px solid rgba(34, 211, 238, 0.2);
+  border-radius: 0.875rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  max-width: 450px;
+  width: 100%;
+  overflow: hidden;
+  animation: scaleInOut 0.3s ease-out;
+
+  @media (max-width: 480px) {
+    max-width: 90%;
+  }
+}
+
+@keyframes scaleInOut {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+// Header
+.dialog-header {
+  padding: 2rem;
+  border-bottom: 1px solid rgba(34, 211, 238, 0.1);
+  background: linear-gradient(90deg, rgba(34, 211, 238, 0.05), transparent);
+}
+
+.dialog-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #e2e8f0;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+// Body
+.dialog-body {
+  padding: 2rem;
+}
+
+.dialog-message {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  margin: 0;
+  line-height: 1.6;
+}
+
+// Footer
+.dialog-footer {
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem 2rem;
+  border-top: 1px solid rgba(34, 211, 238, 0.1);
+  background: rgba(0, 0, 0, 0.2);
+  justify-content: flex-end;
+
+  @media (max-width: 380px) {
+    flex-direction: column;
+  }
+}
+
+// Buttons
+.btn {
+  flex: 1;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(34, 211, 238, 0.3);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  &.btn-primary {
+    background: linear-gradient(135deg, #6366f1, #22d3ee);
+    color: white;
+
+    &:hover {
+      background: linear-gradient(135deg, #7c3aed, #06b6d4);
+    }
+  }
+
+  &.btn-secondary {
+    background: rgba(34, 211, 238, 0.1);
+    border: 1px solid rgba(34, 211, 238, 0.3);
+    color: #22d3ee;
+
+    &:hover {
+      background: rgba(34, 211, 238, 0.2);
+      border-color: rgba(34, 211, 238, 0.5);
+    }
+  }
+
+  &.btn-danger {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+
+    &:hover {
+      background: linear-gradient(135deg, #dc2626, #b91c1c);
+    }
+  }
+
+  @media (max-width: 380px) {
+    flex: none;
+    width: 100%;
+  }
+}

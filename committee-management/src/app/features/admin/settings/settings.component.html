@@ -1,0 +1,318 @@
+<div class="settings-container">
+  <!-- Header -->
+  <div class="settings-header">
+    <h1 class="page-title">Settings & Configuration</h1>
+    <p class="page-subtitle">Manage system settings and preferences</p>
+  </div>
+
+  <!-- Loading State -->
+  <div *ngIf="loading" class="loading-state">
+    <div class="spinner"></div>
+    <p>Loading settings...</p>
+  </div>
+
+  <!-- Settings Content -->
+  <div *ngIf="!loading" class="settings-wrapper">
+    <!-- Tab Navigation -->
+    <div class="tabs-container">
+      <button
+        class="tab-button"
+        [class.active]="activeTab === 'general'"
+        (click)="switchTab('general')"
+      >
+        <i class="icon-settings"></i>
+        <span>General Settings</span>
+      </button>
+      <button
+        class="tab-button"
+        [class.active]="activeTab === 'users'"
+        (click)="switchTab('users')"
+      >
+        <i class="icon-users"></i>
+        <span>User Management</span>
+      </button>
+      <button
+        class="tab-button"
+        [class.active]="activeTab === 'notifications'"
+        (click)="switchTab('notifications')"
+      >
+        <i class="icon-bell"></i>
+        <span>Notifications</span>
+      </button>
+    </div>
+
+    <!-- Tab Content -->
+    <div class="settings-content">
+      <!-- General Settings Tab -->
+      <div class="tab-panel" *ngIf="activeTab === 'general'" [@slideInOut]>
+        <form [formGroup]="generalForm" class="settings-form">
+          <!-- Organization Name -->
+          <div class="form-group">
+            <label>Organization Name</label>
+            <input
+              type="text"
+              formControlName="organizationName"
+              class="form-input"
+              placeholder="Enter organization name"
+            />
+            <div *ngIf="hasError(generalForm, 'organizationName', 'required')" class="error-message">
+              Organization name is required
+            </div>
+            <div *ngIf="hasError(generalForm, 'organizationName', 'minlength')" class="error-message">
+              Minimum 3 characters required
+            </div>
+          </div>
+
+          <!-- Logo Upload -->
+          <div class="form-group">
+            <label>Organization Logo</label>
+            <div class="logo-section">
+              <div class="logo-preview" *ngIf="logoPreview">
+                <img [src]="logoPreview" alt="Logo preview" />
+              </div>
+              <button type="button" class="btn btn-secondary" (click)="selectLogo()" [disabled]="saving">
+                <i class="icon-upload"></i> Upload Logo
+              </button>
+              <input
+                #fileInput
+                type="file"
+                accept="image/*"
+                hidden
+                (change)="onLogoChange($event)"
+              />
+              <p class="help-text">Max 5MB, PNG/JPG/GIF recommended</p>
+            </div>
+          </div>
+
+          <!-- Timezone -->
+          <div class="form-group">
+            <label>Timezone</label>
+            <select formControlName="timezone" class="form-select">
+              <option *ngFor="let tz of timezones" [value]="tz">{{ tz }}</option>
+            </select>
+          </div>
+
+          <!-- Date Format -->
+          <div class="form-group">
+            <label>Date Format</label>
+            <select formControlName="dateFormat" class="form-select">
+              <option *ngFor="let format of dateFormats" [value]="format">{{ format }}</option>
+            </select>
+          </div>
+
+          <!-- Fiscal Year Start -->
+          <div class="form-group">
+            <label>Fiscal Year Start Month</label>
+            <select formControlName="fiscalYearStart" class="form-select">
+              <option *ngFor="let month of fiscalYears" [value]="month">{{ month }}</option>
+            </select>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="form-actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              (click)="saveGeneralSettings()"
+              [disabled]="!canSave(generalForm) || saving"
+            >
+              <span *ngIf="!saving">Save General Settings</span>
+              <span *ngIf="saving"><i class="icon-loading"></i> Saving...</span>
+            </button>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              (click)="generalForm.reset(settings.general)"
+              [disabled]="!generalForm.dirty"
+            >
+              Cancel
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- User Management Settings Tab -->
+      <div class="tab-panel" *ngIf="activeTab === 'users'" [@slideInOut]>
+        <form [formGroup]="userManagementForm" class="settings-form">
+          <!-- Default Role -->
+          <div class="form-group">
+            <label>Default User Role</label>
+            <select formControlName="defaultRole" class="form-select">
+              <option *ngFor="let role of roles" [value]="role.id">{{ role.label }}</option>
+            </select>
+            <p class="help-text">New users will be assigned this role by default</p>
+          </div>
+
+          <!-- Password Minimum Length -->
+          <div class="form-group">
+            <label>Minimum Password Length</label>
+            <div class="input-group">
+              <input
+                type="number"
+                formControlName="passwordMinLength"
+                class="form-input"
+                min="6"
+                max="20"
+              />
+              <span class="input-suffix">characters</span>
+            </div>
+            <div *ngIf="hasError(userManagementForm, 'passwordMinLength', 'min')" class="error-message">
+              Minimum 6 characters required
+            </div>
+            <div *ngIf="hasError(userManagementForm, 'passwordMinLength', 'max')" class="error-message">
+              Maximum 20 characters allowed
+            </div>
+          </div>
+
+          <!-- Require Special Characters -->
+          <div class="form-group">
+            <label class="toggle-label">
+              <input
+                type="checkbox"
+                formControlName="passwordRequireSpecialChars"
+                class="toggle-checkbox"
+              />
+              <span class="toggle-slider"></span>
+              <span class="toggle-text">Require Special Characters in Passwords</span>
+            </label>
+            <p class="help-text">Passwords must include at least one special character (!@#$%^&*)</p>
+          </div>
+
+          <!-- Session Timeout -->
+          <div class="form-group">
+            <label>Session Timeout (Minutes)</label>
+            <div class="input-group">
+              <input
+                type="number"
+                formControlName="sessionTimeout"
+                class="form-input"
+                min="5"
+                max="480"
+              />
+              <span class="input-suffix">minutes</span>
+            </div>
+            <p class="help-text">Users will be logged out after this period of inactivity</p>
+            <div *ngIf="hasError(userManagementForm, 'sessionTimeout', 'min')" class="error-message">
+              Minimum 5 minutes required
+            </div>
+            <div *ngIf="hasError(userManagementForm, 'sessionTimeout', 'max')" class="error-message">
+              Maximum 480 minutes allowed
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="form-actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              (click)="saveUserManagementSettings()"
+              [disabled]="!canSave(userManagementForm) || saving"
+            >
+              <span *ngIf="!saving">Save User Management Settings</span>
+              <span *ngIf="saving"><i class="icon-loading"></i> Saving...</span>
+            </button>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              (click)="userManagementForm.reset(settings.userManagement)"
+              [disabled]="!userManagementForm.dirty"
+            >
+              Cancel
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Notification Settings Tab -->
+      <div class="tab-panel" *ngIf="activeTab === 'notifications'" [@slideInOut]>
+        <form [formGroup]="notificationsForm" class="settings-form">
+          <!-- Email on Meeting Scheduled -->
+          <div class="form-group">
+            <label class="toggle-label">
+              <input
+                type="checkbox"
+                formControlName="emailOnMeetingScheduled"
+                class="toggle-checkbox"
+              />
+              <span class="toggle-slider"></span>
+              <span class="toggle-text">Email Notification on Meeting Scheduled</span>
+            </label>
+            <p class="help-text">Send emails to committee members when a new meeting is scheduled</p>
+          </div>
+
+          <!-- Email on Task Assigned -->
+          <div class="form-group">
+            <label class="toggle-label">
+              <input
+                type="checkbox"
+                formControlName="emailOnTaskAssigned"
+                class="toggle-checkbox"
+              />
+              <span class="toggle-slider"></span>
+              <span class="toggle-text">Email Notification on Task Assigned</span>
+            </label>
+            <p class="help-text">Send emails to users when a new task is assigned to them</p>
+          </div>
+
+          <!-- In-App Alerts -->
+          <div class="form-group">
+            <label class="toggle-label">
+              <input
+                type="checkbox"
+                formControlName="inAppAlerts"
+                class="toggle-checkbox"
+              />
+              <span class="toggle-slider"></span>
+              <span class="toggle-text">In-App Alert Notifications</span>
+            </label>
+            <p class="help-text">Display real-time notifications in the application</p>
+          </div>
+
+          <!-- Daily Digest Email -->
+          <div class="form-group">
+            <label class="toggle-label">
+              <input
+                type="checkbox"
+                formControlName="dailyDigestEmail"
+                class="toggle-checkbox"
+              />
+              <span class="toggle-slider"></span>
+              <span class="toggle-text">Send Daily Digest Email</span>
+            </label>
+            <p class="help-text">Send a summary of daily activities to all users each evening</p>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="form-actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              (click)="saveNotificationSettings()"
+              [disabled]="!notificationsForm.dirty || saving"
+            >
+              <span *ngIf="!saving">Save Notification Settings</span>
+              <span *ngIf="saving"><i class="icon-loading"></i> Saving...</span>
+            </button>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              (click)="notificationsForm.reset(settings.notifications)"
+              [disabled]="!notificationsForm.dirty"
+            >
+              Cancel
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Danger Zone -->
+    <div class="danger-zone">
+      <h3>Danger Zone</h3>
+      <p>Reset all settings to their default values. This action cannot be undone.</p>
+      <button class="btn btn-danger" (click)="resetToDefaults()" [disabled]="saving">
+        <i class="icon-reset"></i> Reset to Defaults
+      </button>
+    </div>
+  </div>
+</div>

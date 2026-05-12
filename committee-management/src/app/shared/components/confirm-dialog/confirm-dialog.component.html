@@ -1,0 +1,23 @@
+<div class="confirm-dialog-overlay" *ngIf="isOpen" (click)="onBackdropClick()" [@fadeInOut]>
+  <div class="confirm-dialog" (click)="$event.stopPropagation()" [@scaleInOut]>
+    <!-- Header -->
+    <div class="dialog-header">
+      <h2 class="dialog-title">{{ title }}</h2>
+    </div>
+
+    <!-- Message -->
+    <div class="dialog-body">
+      <p class="dialog-message">{{ message }}</p>
+    </div>
+
+    <!-- Actions -->
+    <div class="dialog-footer">
+      <button class="btn btn-secondary" (click)="onCancel()">
+        {{ cancelText }}
+      </button>
+      <button class="btn" [class]="confirmType === 'danger' ? 'btn-danger' : 'btn-primary'" (click)="onConfirm()">
+        {{ confirmText }}
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,316 @@
+<div class="page-content">
+  <!-- Page Header -->
+  <div class="page-header-row">
+    <div>
+      <h1 class="page-title">Tasks</h1>
+      <p class="page-subtitle">Manage tasks with Kanban board</p>
+    </div>
+    <button class="btn btn-primary" (click)="openCreateModal()">
+      <span style="margin-right: 0.5rem;">+</span> Add Task
+    </button>
+  </div>
+
+  <!-- Filters Bar -->
+  <div class="filters-bar">
+    <div class="search-container">
+      <input
+        type="text"
+        class="search-input"
+        placeholder="Search tasks..."
+        [value]="searchTerm"
+        (input)="onSearchChange($any($event.target).value)"
+      />
+      <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.35-4.35"></path>
+      </svg>
+    </div>
+
+    <div class="filter-group">
+      <label>Committee</label>
+      <select class="select-input" [value]="selectedCommittee" (change)="onCommitteeChange($any($event.target).value)">
+        <option value="all">All Committees</option>
+        <option *ngFor="let committee of committees" [value]="committee.id">
+          {{ committee.name }}
+        </option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label>Assignee</label>
+      <select class="select-input" [value]="selectedAssignee" (change)="onAssigneeChange($any($event.target).value)">
+        <option value="all">All Assignees</option>
+        <option *ngFor="let member of members" [value]="member.id">
+          {{ member.name }}
+        </option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label>Priority</label>
+      <select class="select-input" [value]="selectedPriority" (change)="onPriorityChange($any($event.target).value)">
+        <option value="all">All Priorities</option>
+        <option value="urgent">Urgent</option>
+        <option value="high">High</option>
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Loading State -->
+  <div *ngIf="loading" class="loading-spinner">
+    <div class="spinner"></div>
+    <p>Loading tasks...</p>
+  </div>
+
+  <!-- Kanban Board -->
+  <div *ngIf="!loading" class="kanban-board">
+    <div *ngFor="let status of statuses" class="kanban-column">
+      <!-- Column Header -->
+      <div class="column-header">
+        <h3 class="column-title">{{ statusLabels[status] }}</h3>
+        <span class="task-count">{{ getTaskCount(status) }}</span>
+      </div>
+
+      <!-- Tasks Container -->
+      <div class="tasks-container">
+        <!-- Empty State -->
+        <div *ngIf="getTasksByStatus(status).length === 0" class="column-empty">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polyline points="9 11 12 14 22 4"></polyline>
+            <path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"></path>
+          </svg>
+          <p>No tasks</p>
+        </div>
+
+        <!-- Task Cards -->
+        <div
+          *ngFor="let task of getTasksByStatus(status); let i = index"
+          class="task-card"
+          [class]="getPriorityClass(task.priority)"
+          (click)="viewTaskDetails(task)"
+        >
+          <!-- Priority Indicator -->
+          <div class="priority-indicator"></div>
+
+          <!-- Card Content -->
+          <div class="card-content">
+            <h4 class="task-title">{{ task.title }}</h4>
+
+            <!-- Task Meta -->
+            <div class="task-meta">
+              <span class="meta-label">{{ task.committee }}</span>
+              <span class="priority-badge" [class]="getPriorityClass(task.priority)">
+                {{ getPriorityLabel(task.priority) }}
+              </span>
+            </div>
+
+            <!-- Due Date -->
+            <div class="due-date" [class.overdue]="isOverdue(task.dueDate)">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              {{ formatDate(task.dueDate) }}
+            </div>
+
+            <!-- Assignee Avatar -->
+            <div class="assignee">
+              <div class="avatar">{{ getInitials(getAssigneeName(task)) }}</div>
+              <span>{{ getAssigneeName(task) }}</span>
+            </div>
+          </div>
+
+          <!-- Status Change Menu -->
+          <div class="card-footer">
+            <select
+              [value]="task.status"
+              (change)="onTaskStatusChange(task.id || task._id, $event)"
+              class="status-select"
+            >
+              <option value="todo">To Do</option>
+              <option value="in_progress">In Progress</option>
+              <option value="review">Review</option>
+              <option value="done">Done</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Overlay -->
+  <div *ngIf="showModal" class="modal-overlay" (click)="closeModal()"></div>
+
+  <!-- Create/Edit Modal -->
+  <div [class.modal-panel]="true" [class.open]="showModal">
+    <div class="modal-content" (click)="$event.stopPropagation()">
+      <div class="modal-header">
+        <h2 class="modal-title">{{ editingTask ? 'Edit Task' : 'Add Task' }}</h2>
+        <button class="btn-icon btn-close" (click)="closeModal()">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form [formGroup]="taskForm" class="modal-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Title *</label>
+            <input type="text" class="form-input" formControlName="title" placeholder="Task title" />
+          </div>
+
+          <div class="form-group">
+            <label>Priority *</label>
+            <select class="form-input" formControlName="priority">
+              <option value="low">Low</option>
+              <option value="medium">Medium</option>
+              <option value="high">High</option>
+              <option value="urgent">Urgent</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <label>Description *</label>
+            <textarea class="form-input" formControlName="description" placeholder="Task description" rows="4"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Committee *</label>
+            <select class="form-input" formControlName="committee">
+              <option value="">Select committee</option>
+              <option *ngFor="let committee of committees" [value]="committee.id">
+                {{ committee.name }}
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Assign To *</label>
+            <select class="form-input" formControlName="assignedTo">
+              <option value="">Select member</option>
+              <option *ngFor="let member of members" [value]="member.id">
+                {{ member.name }}
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Due Date *</label>
+            <input type="date" class="form-input" formControlName="dueDate" />
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" (click)="closeModal()">Cancel</button>
+          <button type="button" class="btn btn-primary" (click)="saveTask()" [disabled]="taskForm.invalid">
+            {{ editingTask ? 'Update Task' : 'Add Task' }}
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Detail Panel Overlay -->
+  <div *ngIf="showDetailPanel" class="detail-overlay" (click)="closeDetailPanel()"></div>
+
+  <!-- Detail Panel -->
+  <div [class.detail-panel]="true" [class.open]="showDetailPanel">
+    <div class="detail-content" (click)="$event.stopPropagation()">
+      <div class="detail-header" *ngIf="selectedTask">
+        <div>
+          <h2>{{ selectedTask.title }}</h2>
+          <span class="priority-badge" [class]="getPriorityClass(selectedTask.priority)">
+            {{ getPriorityLabel(selectedTask.priority) }}
+          </span>
+        </div>
+        <button class="btn-icon" (click)="closeDetailPanel()">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="detail-body" *ngIf="selectedTask">
+        <!-- Info Section -->
+        <div class="info-section">
+          <div class="info-item">
+            <label>Status</label>
+            <select [value]="selectedTask.status" (change)="onTaskStatusChange(selectedTask.id || selectedTask._id, $event)" class="form-input">
+              <option value="todo">To Do</option>
+              <option value="in_progress">In Progress</option>
+              <option value="review">Review</option>
+              <option value="done">Done</option>
+            </select>
+          </div>
+          <div class="info-item">
+            <label>Committee</label>
+            <p>{{ selectedTask.committee }}</p>
+          </div>
+          <div class="info-item">
+            <label>Assigned To</label>
+            <p>{{ getAssigneeName(selectedTask) }}</p>
+          </div>
+          <div class="info-item">
+            <label>Due Date</label>
+            <p [class.overdue]="isOverdue(selectedTask.dueDate)">
+              {{ formatDate(selectedTask.dueDate) }}
+            </p>
+          </div>
+        </div>
+
+        <!-- Description -->
+        <div class="section">
+          <h3>Description</h3>
+          <p>{{ selectedTask.description }}</p>
+        </div>
+
+        <!-- Comments Section -->
+        <div class="section">
+          <h3>Comments</h3>
+          <div class="comments-list">
+            <div *ngFor="let comment of selectedTask.comments || []" class="comment-item">
+              <div class="comment-author">{{ comment.author }}</div>
+              <p class="comment-text">{{ comment.text }}</p>
+              <span class="comment-date">{{ comment.createdAt }}</span>
+            </div>
+          </div>
+          <div class="comment-input">
+            <textarea placeholder="Add a comment..." rows="3" class="form-input"></textarea>
+            <button class="btn btn-primary" onclick="alert('Comment feature coming soon')">Add Comment</button>
+          </div>
+        </div>
+
+        <!-- Attachments -->
+        <div class="section">
+          <h3>Attachments</h3>
+          <div class="attachments-list">
+            <div *ngFor="let attachment of selectedTask.attachments || []" class="attachment-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>{{ getAttachmentName(attachment) }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-footer" *ngIf="selectedTask">
+        <button class="btn btn-secondary" (click)="openEditModal(selectedTask); closeDetailPanel()">
+          Edit Task
+        </button>
+        <button class="btn btn-danger" (click)="deleteTask(selectedTask.id!, selectedTask.title); closeDetailPanel()">
+          Delete Task
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

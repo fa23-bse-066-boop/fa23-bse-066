@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd committee-management && npm install && npm run build",
+  "outputDirectory": "committee-management/dist/committee-management",
+  "framework": "angular",
+  "devCommand": "cd committee-management && npm run start",
+  "installCommand": "cd committee-management && npm install"
+}

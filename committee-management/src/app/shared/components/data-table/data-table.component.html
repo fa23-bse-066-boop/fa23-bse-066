@@ -1,0 +1,49 @@
+<div class="data-table-wrapper">
+  <!-- Empty State -->
+  <div *ngIf="!loading && data.length === 0" class="empty-state">
+    <i class="icon-table"></i>
+    <p>No data available</p>
+  </div>
+
+  <!-- Table -->
+  <div *ngIf="data.length > 0 || loading" class="table-container">
+    <table class="data-table">
+      <!-- Table Header -->
+      <thead>
+        <tr>
+          <th *ngFor="let col of columns" [style.width]="col.width" [class.sortable]="col.sortable" (click)="onColumnClick(col)">
+            <div class="th-content">
+              <span>{{ col.label }}</span>
+              <span *ngIf="col.sortable" class="sort-indicator">{{ getSortIndicator(col) }}</span>
+            </div>
+          </th>
+        </tr>
+      </thead>
+
+      <!-- Table Body -->
+      <tbody>
+        <!-- Skeleton Rows (Loading) -->
+        <tr *ngFor="let skeleton of getSkeletonRows(); let i = index" class="skeleton-row" [style.animation]="'pulse 1.5s ease-in-out ' + (i * 100) + 'ms infinite'">
+          <td *ngFor="let col of columns">
+            <div class="skeleton skeleton-text"></div>
+          </td>
+        </tr>
+
+        <!-- Data Rows -->
+        <tr *ngFor="let row of getPaginatedData(); let i = index; let last = last" class="data-row" [style.animation]="'slideIn 0.4s ease-out ' + (i * 50) + 'ms'" (click)="onRowClick(row)">
+          <td *ngFor="let col of columns" [style.width]="col.width">
+            <!-- Custom Template -->
+            <ng-container *ngIf="col.template">
+              <ng-container *ngTemplateOutlet="col.template; context: { $implicit: row, column: col }"></ng-container>
+            </ng-container>
+
+            <!-- Default Cell Rendering -->
+            <span *ngIf="!col.template" class="cell-content">
+              {{ row[col.key] }}
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

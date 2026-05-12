@@ -1,0 +1,16 @@
+<div class="stat-card" [class]="'stat-card--' + color">
+  <div class="stat-header">
+    <div class="stat-icon">
+      <i [class]="icon"></i>
+    </div>
+    <div class="stat-change" [class]="'stat-change--' + changeType">
+      <span class="change-icon">{{ getChangeIcon() }}</span>
+      <span class="change-text">{{ change }}</span>
+    </div>
+  </div>
+
+  <div class="stat-content">
+    <p class="stat-label">{{ label }}</p>
+    <h2 class="stat-value">{{ displayValue }}</h2>
+  </div>
+</div>

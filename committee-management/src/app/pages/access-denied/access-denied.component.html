@@ -1,0 +1,42 @@
+<div class="access-denied-container">
+  <div class="access-denied-content">
+    <!-- Gradient Background -->
+    <div class="background-gradient"></div>
+
+    <!-- Shield Icon -->
+    <div class="shield-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2L4 5v7c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-8-3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 12.5L9 10m0 0l3-3m0 3l3-3m0 0l3 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <!-- Title -->
+    <h1 class="access-title">Access Denied</h1>
+
+    <!-- Message -->
+    <p class="access-message">
+      You don't have permission to access this resource. If you believe this is an error, please contact your administrator.
+    </p>
+
+    <!-- Details -->
+    <div class="access-details">
+      <p class="detail-label">Why you see this:</p>
+      <ul>
+        <li>Your user role doesn't have access to this section</li>
+        <li>Your session may have expired</li>
+        <li>The resource requires special permissions</li>
+      </ul>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+      <button class="btn btn-secondary" (click)="goBack()">
+        ← Go Back
+      </button>
+      <button class="btn btn-primary" (click)="goToDashboard()">
+        Return to Home →
+      </button>
+    </div>
+  </div>
+</div>

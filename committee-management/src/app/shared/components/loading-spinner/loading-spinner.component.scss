@@ -1,0 +1,136 @@
+.spinner-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+
+  &.full-page {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 9999;
+    backdrop-filter: blur(4px);
+  }
+}
+
+// Size Variants
+.spinner-size--small {
+  .spinner {
+    width: 40px;
+    height: 40px;
+
+    .spinner-ring {
+      width: 40px;
+      height: 40px;
+      border-width: 2px;
+    }
+
+    .spinner-dot {
+      width: 8px;
+      height: 8px;
+    }
+  }
+
+  .spinner-message {
+    font-size: 0.85rem;
+  }
+}
+
+.spinner-size--medium {
+  .spinner {
+    width: 60px;
+    height: 60px;
+
+    .spinner-ring {
+      width: 60px;
+      height: 60px;
+      border-width: 3px;
+    }
+
+    .spinner-dot {
+      width: 12px;
+      height: 12px;
+    }
+  }
+
+  .spinner-message {
+    font-size: 0.9rem;
+  }
+}
+
+.spinner-size--large {
+  .spinner {
+    width: 80px;
+    height: 80px;
+
+    .spinner-ring {
+      width: 80px;
+      height: 80px;
+      border-width: 4px;
+    }
+
+    .spinner-dot {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  .spinner-message {
+    font-size: 1rem;
+  }
+}
+
+// Spinner
+.spinner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// Spinning Ring
+.spinner-ring {
+  border: 3px solid rgba(34, 211, 238, 0.2);
+  border-top-color: #22d3ee;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+// Center Dot (Brand Mark)
+.spinner-dot {
+  position: absolute;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.5);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+}
+
+// Message
+.spinner-message {
+  color: #cbd5e1;
+  font-weight: 500;
+  text-align: center;
+  letter-spacing: 0.5px;
+}

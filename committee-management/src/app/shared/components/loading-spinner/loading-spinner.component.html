@@ -1,0 +1,7 @@
+<div class="spinner-container" [class.full-page]="fullPage" [class]="'spinner-size--' + size">
+  <div class="spinner">
+    <div class="spinner-ring"></div>
+    <div class="spinner-dot"></div>
+  </div>
+  <p *ngIf="message" class="spinner-message">{{ message }}</p>
+</div>

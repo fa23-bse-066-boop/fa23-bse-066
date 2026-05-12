@@ -1,0 +1,2426 @@
+﻿Application bundle generation failed. [7.855 seconds] - 2026-05-04T06:03:11.081Z
+
+node.exe : [1m[33m[33mΓû▓ 
+[43;33m[[43;30mWARNING[43;33m][0m 
+[1mNG8107: NG8107: The left side of this 
+optional chain operation does not include 
+'null' or 'undefined' in its type, therefore 
+the '?.' operator can be replaced with the 
+'.' operator. Find more at https://v21.angular
+.dev/extended-diagnostics/NG8107[0m 
+[1m[35m[plugin angular-compiler][0m
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( 
+   [1m[33m[33mΓ...r-compiler][0m:String)  
+   [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandEr 
+   ror
+ 
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:258:43:
+[37m      258 Γöé ...       <p>{{ 
+selectedTask.assignedTo?.[32mname[37m || 
+'Unassigned' }}</p>
+          Γò╡                                 
+         [32m~~~~[0m
+
+  Warning occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33mΓû▓ 
+[43;33m[[43;30mWARNING[43;33m][0m 
+[1mDeprecation[0m [1m[35m[plugin 
+angular-sass][0m
+
+    src/app/features/auth/register/register.co
+mponent.scss:1:8:
+[37m      1 Γöé @import 
+[32m[37m'../login/login.component.scss';
+        Γò╡         [32m^[0m
+
+
+  Sass @import rules are deprecated and will 
+be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: 
+[4mhttps://sass-lang.com/d/import[0m
+
+[39m[22m
+[1m[31m[31mX 
+[41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8001: 'router-outlet' is not a known 
+element:
+1. If 'router-outlet' is an Angular 
+component, then verify that it is part of 
+this module.
+2. If 'router-outlet' is a Web Component then 
+add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.html:0:0:
+[37m      0 Γöé [32m[37m
+        Γò╡ [32m^[0m
+
+  Error occurs in the template of component 
+App.
+
+    src/app/app.ts:5:15:
+[37m      5 Γöé   templateUrl: 
+[32m'./app.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8001: 'app-page-header' is not a known 
+element:
+1. If 'app-page-header' is an Angular 
+component, then verify that it is part of 
+this module.
+2. If 'app-page-header' is a Web Component 
+then add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:3:2:
+[37m      3 Γöé   [32m<app-page-header[37m
+        Γò╡   [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8004: No pipe found with name 'async'.
+To fix this, import the "AsyncPipe" class 
+from "@angular/common" and add it to the 
+"imports" array of the module declaring the 
+component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:4:59:
+[37m      4 Γöé ...itle]="greeting + ', ' + 
+(authService.currentUser$ | 
+[32masync[37m)?.name!"
+        Γò╡                                   
+                      [32m~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8001: 'app-stat-card' is not a known 
+element:
+1. If 'app-stat-card' is an Angular 
+component, then verify that it is part of 
+this module.
+2. If 'app-stat-card' is a Web Component then 
+add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:10:4:
+[37m      10 Γöé     [32m<app-stat-card[37m
+         Γò╡     [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'label' since it 
+isn't a known property of 'app-stat-card'.
+1. If 'app-stat-card' is an Angular component 
+and it has 'label' input, then verify that it 
+is part of this module.
+2. If 'app-stat-card' is a Web Component then 
+add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.
+3. To allow any property add 
+'NO_ERRORS_SCHEMA' to the '@NgModule.schemas' 
+of this component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:12:6:
+[37m      12 Γöé       
+[32m[label]="stat.label"[37m
+         Γò╡       
+[32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'value' since it 
+isn't a known property of 'app-stat-card'.
+1. If 'app-stat-card' is an Angular component 
+and it has 'value' input, then verify that it 
+is part of this module.
+2. If 'app-stat-card' is a Web Component then 
+add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.
+3. To allow any property add 
+'NO_ERRORS_SCHEMA' to the '@NgModule.schemas' 
+of this component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:13:6:
+[37m      13 Γöé       
+[32m[value]="stat.value"[37m
+         Γò╡       
+[32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'change' since it 
+isn't a known property of 'app-stat-card'.
+1. If 'app-stat-card' is an Angular component 
+and it has 'change' input, then verify that 
+it is part of this module.
+2. If 'app-stat-card' is a Web Component then 
+add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.
+3. To allow any property add 
+'NO_ERRORS_SCHEMA' to the '@NgModule.schemas' 
+of this component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:14:6:
+[37m      14 Γöé       
+[32m[change]="stat.change"[37m
+         Γò╡       
+[32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'changeType' since 
+it isn't a known property of 'app-stat-card'.
+1. If 'app-stat-card' is an Angular component 
+and it has 'changeType' input, then verify 
+that it is part of this module.
+2. If 'app-stat-card' is a Web Component then 
+add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.
+3. To allow any property add 
+'NO_ERRORS_SCHEMA' to the '@NgModule.schemas' 
+of this component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:15:6:
+[37m      15 Γöé       
+[32m[changeType]="stat.changeType"[37m
+         Γò╡       
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'icon' since it 
+isn't a known property of 'app-stat-card'.
+1. If 'app-stat-card' is an Angular component 
+and it has 'icon' input, then verify that it 
+is part of this module.
+2. If 'app-stat-card' is a Web Component then 
+add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.
+3. To allow any property add 
+'NO_ERRORS_SCHEMA' to the '@NgModule.schemas' 
+of this component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:16:6:
+[37m      16 Γöé       
+[32m[icon]="stat.icon"[37m
+         Γò╡       [32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'color' since it 
+isn't a known property of 'app-stat-card'.
+1. If 'app-stat-card' is an Angular component 
+and it has 'color' input, then verify that it 
+is part of this module.
+2. If 'app-stat-card' is a Web Component then 
+add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.
+3. To allow any property add 
+'NO_ERRORS_SCHEMA' to the '@NgModule.schemas' 
+of this component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:17:6:
+[37m      17 Γöé       
+[32m[color]="stat.color"[37m
+         Γò╡       
+[32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngClass' since it 
+isn't a known property of 'div'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:56:15:
+[37m      56 Γöé           <div 
+[32m[ngClass]="'status-' + 
+meeting.status"[37m class="meeti...
+         Γò╡                [32m~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8004: No pipe found with name 
+'uppercase'.
+To fix this, import the "UpperCasePipe" class 
+from "@angular/common" and add it to the 
+"imports" array of the module declaring the 
+component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:57:32:
+[37m      57 Γöé             {{ 
+meeting.status | [32muppercase[37m }}
+         Γò╡                                 
+[32m~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'type' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:74:8:
+[37m      74 Γöé         
+[32m[type]="'line'"[37m
+         Γò╡         [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'data' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:75:8:
+[37m      75 Γöé         
+[32m[data]="chartData"[37m
+         Γò╡         
+[32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'options' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:76:8:
+[37m      76 Γöé         
+[32m[options]="chartOptions"[37m
+         Γò╡         
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'plugins' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.html:77:8:
+[37m      77 Γöé         
+[32m[plugins]="[]"[37m
+         Γò╡         [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminDashboardComponent.
+
+    src/app/features/admin/admin-dashboard/adm
+in-dashboard.component.ts:15:15:
+[37m      15 Γöé   templateUrl: 
+[32m'./admin-dashboard.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'routerLink' since 
+it isn't a known property of 'a'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/admin-layout/admin-
+layout.component.html:32:12:
+[37m      32 Γöé             
+[32m[routerLink]="item.route"[37m
+         Γò╡             
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminLayoutComponent.
+
+    src/app/features/admin/admin-layout/admin-
+layout.component.ts:17:15:
+[37m      17 Γöé   templateUrl: 
+[32m'./admin-layout.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8004: No pipe found with name 
+'uppercase'.
+To fix this, import the "UpperCasePipe" class 
+from "@angular/common" and add it to the 
+"imports" array of the module declaring the 
+component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-layout/admin-
+layout.component.html:48:56:
+[37m      48 Γöé           {{ 
+authService.currentUser?.name?.charAt(0) | 
+[32muppercase[37m }}
+         Γò╡                                  
+                       [32m~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminLayoutComponent.
+
+    src/app/features/admin/admin-layout/admin-
+layout.component.ts:17:15:
+[37m      17 Γöé   templateUrl: 
+[32m'./admin-layout.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8004: No pipe found with name 
+'uppercase'.
+To fix this, import the "UpperCasePipe" class 
+from "@angular/common" and add it to the 
+"imports" array of the module declaring the 
+component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-layout/admin-
+layout.component.html:91:58:
+[37m      91 Γöé ...        {{ 
+authService.currentUser?.name?.charAt(0) | 
+[32muppercase[37m }}
+         Γò╡                                  
+                        [32m~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminLayoutComponent.
+
+    src/app/features/admin/admin-layout/admin-
+layout.component.ts:17:15:
+[37m      17 Γöé   templateUrl: 
+[32m'./admin-layout.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8001: 'router-outlet' is not a known 
+element:
+1. If 'router-outlet' is an Angular 
+component, then verify that it is part of 
+this module.
+2. If 'router-outlet' is a Web Component then 
+add 'CUSTOM_ELEMENTS_SCHEMA' to the 
+'@NgModule.schemas' of this component to 
+suppress this message.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/admin-layout/admin-
+layout.component.html:100:6:
+[37m      100 Γöé       
+[32m<router-outlet>[37m</router-outlet>
+          Γò╡       [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+AdminLayoutComponent.
+
+    src/app/features/admin/admin-layout/admin-
+layout.component.ts:17:15:
+[37m      17 Γöé   templateUrl: 
+[32m'./admin-layout.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2305: Module '"ng2-charts"' has no 
+exported member 'NgChartsModule'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    
+src/app/features/admin/admin.module.ts:5:9:
+[37m      5 Γöé import { 
+[32mNgChartsModule[37m } from 'ng2-charts';
+        Γò╡          [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG1010: Value at position 2 in the 
+NgModule.imports of AdminModule is not a 
+reference
+  Value could not be determined 
+statically.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    
+src/app/features/admin/admin.module.ts:38:11:
+[37m      38 Γöé   imports: 
+[32m[CommonModule, SharedModule, 
+NgChartsModule, RouterModu[37m...
+         Γò╡            [32m~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Unknown reference.
+
+    
+src/app/features/admin/admin.module.ts:38:40:
+[37m      38 Γöé ...monModule, SharedModule, 
+[32mNgChartsModule[37m, 
+RouterModule.forChild(...
+         Γò╡                             
+[32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS7053: Element implicitly has an 'any' 
+type because expression of type 'any' can't 
+be used to index type '{ active: string; 
+inactive: string; dissolved: string; all: 
+string; }'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/committees/committe
+es.component.html:39:13:
+[37m      39 Γöé           {{ 
+[32mstatusLabels[status][37m }}
+         Γò╡              
+[32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+CommitteesComponent.
+
+    src/app/features/admin/committees/committe
+es.component.ts:10:15:
+[37m      10 Γöé   templateUrl: 
+[32m'./committees.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS7053: Element implicitly has an 'any' 
+type because expression of type 'any' can't 
+be used to index type '{ all: string; 
+standing: string; "ad-hoc": string; special: 
+string; advisory: string; }'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/committees/committe
+es.component.html:53:13:
+[37m      53 Γöé           {{ 
+[32mtypeLabels[type][37m }}
+         Γò╡              
+[32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+CommitteesComponent.
+
+    src/app/features/admin/committees/committe
+es.component.ts:10:15:
+[37m      10 Γöé   templateUrl: 
+[32m'./committees.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'formGroup' since 
+it isn't a known property of 'form'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/committees/committe
+es.component.html:180:12:
+[37m      180 Γöé       <form 
+[32m[formGroup]="committeeForm"[37m 
+class="modal-form">
+          Γò╡             
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+CommitteesComponent.
+
+    src/app/features/admin/committees/committe
+es.component.ts:10:15:
+[37m      10 Γöé   templateUrl: 
+[32m'./committees.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2339: Property 'value' does not exist 
+on type 'EventTarget'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:63:105:
+[37m      63 Γöé ...ectedCommittee" (change)=
+"onCommitteeChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:63:105:
+[37m      63 Γöé ...ectedCommittee" (change)=
+"onCommitteeChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS7053: Element implicitly has an 'any' 
+type because expression of type 'any' can't 
+be used to index type '{ all: string; 
+scheduled: string; ongoing: string; 
+completed: string; cancelled: string; }'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:75:13:
+[37m      75 Γöé           {{ 
+[32mstatusLabels[status][37m }}
+         Γò╡              
+[32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:82:46:
+[37m      82 Γöé ...ss="select-input" 
+[32m[(ngModel)]="dateRangeStart"[37m 
+(change)="loadMe...
+         Γò╡                      
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:87:46:
+[37m      87 Γöé ...ass="select-input" 
+[32m[(ngModel)]="dateRangeEnd"[37m 
+(change)="loadMee...
+         Γò╡                       
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8001: ':svg:place' is not a known 
+element:
+1. If ':svg:place' is an Angular component, 
+then verify that it is part of this module.
+2. To allow any element add 
+'NO_ERRORS_SCHEMA' to the '@NgModule.schemas' 
+of this component.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:122:16:
+[37m      122 Γöé ...          [32m<place 
+x="3" y="4" width="18" height="18" rx="2" 
+ry=[37m...
+          Γò╡              [32m~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'formGroup' since 
+it isn't a known property of 'form'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:197:12:
+[37m      197 Γöé       <form 
+[32m[formGroup]="meetingForm"[37m 
+class="modal-form">
+          Γò╡             
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:269:49:
+[37m      269 Γöé ...matDateTime(selectedMeet
+ing.[32magenda[37m) }} - {{ 
+formatTime(selecte...
+          Γò╡                                
+[32m~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:269:92:
+[37m      269 Γöé ...Meeting.agenda) }} - {{ 
+formatTime(selectedMeeting.[32magenda[37m) 
+}}</p>
+          Γò╡                                 
+                      [32m~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:273:34:
+[37m      273 Γöé             <p>{{ 
+selectedMeeting.[32mvenue[37m }}</p>
+          Γò╡                                 
+  [32m~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:277:76:
+[37m      277 Γöé ...lass="status-badge" 
+[class]="'status-' + 
+selectedMeeting.[32mstatus[37m">
+          Γò╡                                 
+                            [32m~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:278:48:
+[37m      278 Γöé               {{ getStatusL
+abel(selectedMeeting.[32mstatus[37m) }}
+          Γò╡                                 
+                [32m~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/meetings/meetings.c
+omponent.html:286:32:
+[37m      286 Γöé           <p>{{ 
+selectedMeeting.[32magenda[37m }}</p>
+          Γò╡                                 
+[32m~~~~~~[0m
+
+  Error occurs in the template of component 
+MeetingsComponent.
+
+    src/app/features/admin/meetings/meetings.c
+omponent.ts:13:15:
+[37m      13 Γöé   templateUrl: 
+[32m'./meetings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2339: Property 'value' does not exist 
+on type 'EventTarget'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/members/members.com
+ponent.html:31:95:
+[37m      31 Γöé ...alue]="selectedRole" (cha
+nge)="onRoleChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+MembersComponent.
+
+    src/app/features/admin/members/members.com
+ponent.ts:9:15:
+[37m      9 Γöé   templateUrl: 
+[32m'./members.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/members/members.com
+ponent.html:31:95:
+[37m      31 Γöé ...alue]="selectedRole" (cha
+nge)="onRoleChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+MembersComponent.
+
+    src/app/features/admin/members/members.com
+ponent.ts:9:15:
+[37m      9 Γöé   templateUrl: 
+[32m'./members.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2339: Property 'value' does not exist 
+on type 'EventTarget'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/members/members.com
+ponent.html:42:99:
+[37m      42 Γöé ...]="selectedStatus" (chang
+e)="onStatusChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+MembersComponent.
+
+    src/app/features/admin/members/members.com
+ponent.ts:9:15:
+[37m      9 Γöé   templateUrl: 
+[32m'./members.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/members/members.com
+ponent.html:42:99:
+[37m      42 Γöé ...]="selectedStatus" (chang
+e)="onStatusChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+MembersComponent.
+
+    src/app/features/admin/members/members.com
+ponent.ts:9:15:
+[37m      9 Γöé   templateUrl: 
+[32m'./members.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'formGroup' since 
+it isn't a known property of 'form'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/members/members.com
+ponent.html:175:12:
+[37m      175 Γöé       <form 
+[32m[formGroup]="memberForm"[37m 
+class="modal-form">
+          Γò╡             
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+MembersComponent.
+
+    src/app/features/admin/members/members.com
+ponent.ts:9:15:
+[37m      9 Γöé   templateUrl: 
+[32m'./members.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2345: Argument of type 'User | null' is 
+not assignable to parameter of type 'User'.
+  Type 'null' is not assignable to type 
+'User'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/members/members.com
+ponent.html:241:35:
+[37m      241 Γöé             (click)="resetP
+assword([32meditingMember[37m)"
+          Γò╡                                 
+   [32m~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+MembersComponent.
+
+    src/app/features/admin/members/members.com
+ponent.ts:9:15:
+[37m      9 Γöé   templateUrl: 
+[32m'./members.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'select'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:22:14:
+[37m      22 Γöé       <select 
+[32m[(ngModel)]="selectedCommittee"[37m 
+(change)="onCommitte...
+         Γò╡               
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:32:25:
+[37m      32 Γöé ...input type="date" 
+[32m[(ngModel)]="dateRangeStart"[37m 
+(change)="onDate...
+         Γò╡                      
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:37:25:
+[37m      37 Γöé ...<input type="date" 
+[32m[(ngModel)]="dateRangeEnd"[37m 
+(change)="onDateC...
+         Γò╡                       
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:43:77:
+[37m      43 Γöé ...e" value="overview" 
+[32m[(ngModel)]="reportType"[37m 
+(change)="onReport...
+         Γò╡                        
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:45:77:
+[37m      45 Γöé ...e" value="detailed" 
+[32m[(ngModel)]="reportType"[37m 
+(change)="onReport...
+         Γò╡                        
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8003: No directive found with exportAs 
+'baseChart'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:64:23:
+[37m      64 Γöé         
+#meetingChart="[32mbaseChart[37m"
+         Γò╡                        
+[32m~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'data' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:65:8:
+[37m      65 Γöé         
+[32m[data]="meetingChartData"[37m
+         Γò╡         
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'options' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:66:8:
+[37m      66 Γöé         
+[32m[options]="meetingChartOptions"[37m
+         Γò╡         
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'plugins' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:68:8:
+[37m      68 Γöé         
+[32m[plugins]="[]"[37m
+         Γò╡         [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8003: No directive found with exportAs 
+'baseChart'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:77:26:
+[37m      77 Γöé         
+#attendanceChart="[32mbaseChart[37m"
+         Γò╡                           
+[32m~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'data' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:78:8:
+[37m      78 Γöé         
+[32m[data]="attendanceChartData"[37m
+         Γò╡         
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'options' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:79:8:
+[37m      79 Γöé         
+[32m[options]="attendanceChartOptions"[37m
+         Γò╡         
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'plugins' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:81:8:
+[37m      81 Γöé         
+[32m[plugins]="[]"[37m
+         Γò╡         [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8003: No directive found with exportAs 
+'baseChart'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:90:20:
+[37m      90 Γöé         
+#taskChart="[32mbaseChart[37m"
+         Γò╡                     
+[32m~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'data' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:91:8:
+[37m      91 Γöé         
+[32m[data]="taskChartData"[37m
+         Γò╡         
+[32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'options' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:92:8:
+[37m      92 Γöé         
+[32m[options]="taskChartOptions"[37m
+         Γò╡         
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'plugins' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:94:8:
+[37m      94 Γöé         
+[32m[plugins]="[]"[37m
+         Γò╡         [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8003: No directive found with exportAs 
+'baseChart'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:103:24:
+[37m      103 Γöé         
+#activityChart="[32mbaseChart[37m"
+          Γò╡                         
+[32m~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'data' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:104:8:
+[37m      104 Γöé         
+[32m[data]="activityChartData"[37m
+          Γò╡         
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'options' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:105:8:
+[37m      105 Γöé         
+[32m[options]="activityChartOptions"[37m
+          Γò╡         
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'plugins' since it 
+isn't a known property of 'canvas'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:107:8:
+[37m      107 Γöé         
+[32m[plugins]="[]"[37m
+          Γò╡         [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngClass' since it 
+isn't a known property of 'span'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/reports/reports.com
+ponent.html:149:43:
+[37m      149 Γöé ...ce-badge" 
+[32m[ngClass]="{ high: row.avgAttendance >= 
+80, medium: [37m...
+          Γò╡              [32m~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+ReportsComponent.
+
+    src/app/features/admin/reports/reports.com
+ponent.ts:20:15:
+[37m      20 Γöé   templateUrl: 
+[32m'./reports.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'formGroup' since 
+it isn't a known property of 'form'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/settings/settings.c
+omponent.html:48:14:
+[37m      48 Γöé         <form 
+[32m[formGroup]="generalForm"[37m 
+class="settings-form">
+         Γò╡               
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+SettingsComponent.
+
+    src/app/features/admin/settings/settings.c
+omponent.ts:30:15:
+[37m      30 Γöé   templateUrl: 
+[32m'./settings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'formGroup' since 
+it isn't a known property of 'form'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/settings/settings.c
+omponent.html:136:14:
+[37m      136 Γöé         <form 
+[32m[formGroup]="userManagementForm"[37m 
+class="settings-fo...
+          Γò╡               
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+SettingsComponent.
+
+    src/app/features/admin/settings/settings.c
+omponent.ts:30:15:
+[37m      30 Γöé   templateUrl: 
+[32m'./settings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'formGroup' since 
+it isn't a known property of 'form'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/settings/settings.c
+omponent.html:228:14:
+[37m      228 Γöé         <form 
+[32m[formGroup]="notificationsForm"[37m 
+class="settings-form">
+          Γò╡               
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+SettingsComponent.
+
+    src/app/features/admin/settings/settings.c
+omponent.ts:30:15:
+[37m      30 Γöé   templateUrl: 
+[32m'./settings.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2345: Argument of type 
+'Partial<AppSettings>' is not assignable to 
+parameter of type 'Partial<import("C:/Advance 
+web/Committee System/committee-management/src/
+app/core/services/settings.service").AppSettin
+gs>'.
+  Types of property 'general' are 
+incompatible.
+    Type '{ organizationName: string; 
+timezone: string; dateFormat: string; 
+fiscalYearStart: string | number; logo?: 
+string | undefined; } | undefined' is not 
+assignable to type '{ organizationName: 
+string; logo?: string | undefined; timezone: 
+string; dateFormat: string; fiscalYearStart: 
+number; } | undefined'.
+      Type '{ organizationName: string; 
+timezone: string; dateFormat: string; 
+fiscalYearStart: string | number; logo?: 
+string | undefined; }' is not assignable to 
+type '{ organizationName: string; logo?: 
+string | undefined; timezone: string; 
+dateFormat: string; fiscalYearStart: number; 
+}'.
+        Types of property 'fiscalYearStart' 
+are incompatible.
+          Type 'string | number' is not 
+assignable to type 'number'.
+            Type 'string' is not assignable 
+to type 'number'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/settings/settings.c
+omponent.ts:178:40:
+[37m      178 Γöé     this.settingsService.up
+dateSettings([32mupdated[37m).subscribe({
+          Γò╡                                 
+        [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2345: Argument of type 
+'Partial<AppSettings>' is not assignable to 
+parameter of type 'Partial<import("C:/Advance 
+web/Committee System/committee-management/src/
+app/core/services/settings.service").AppSettin
+gs>'.
+  Types of property 'general' are 
+incompatible.
+    Type '{ organizationName: string; 
+timezone: string; dateFormat: string; 
+fiscalYearStart: string | number; logo?: 
+string | undefined; } | undefined' is not 
+assignable to type '{ organizationName: 
+string; logo?: string | undefined; timezone: 
+string; dateFormat: string; fiscalYearStart: 
+number; } | undefined'.
+      Type '{ organizationName: string; 
+timezone: string; dateFormat: string; 
+fiscalYearStart: string | number; logo?: 
+string | undefined; }' is not assignable to 
+type '{ organizationName: string; logo?: 
+string | undefined; timezone: string; 
+dateFormat: string; fiscalYearStart: number; 
+}'.
+        Types of property 'fiscalYearStart' 
+are incompatible.
+          Type 'string | number' is not 
+assignable to type 'number'.
+            Type 'string' is not assignable 
+to type 'number'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/settings/settings.c
+omponent.ts:205:40:
+[37m      205 Γöé     this.settingsService.up
+dateSettings([32mupdated[37m).subscribe({
+          Γò╡                                 
+        [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2345: Argument of type 
+'Partial<AppSettings>' is not assignable to 
+parameter of type 'Partial<import("C:/Advance 
+web/Committee System/committee-management/src/
+app/core/services/settings.service").AppSettin
+gs>'.
+  Types of property 'general' are 
+incompatible.
+    Type '{ organizationName: string; 
+timezone: string; dateFormat: string; 
+fiscalYearStart: string | number; logo?: 
+string | undefined; } | undefined' is not 
+assignable to type '{ organizationName: 
+string; logo?: string | undefined; timezone: 
+string; dateFormat: string; fiscalYearStart: 
+number; } | undefined'.
+      Type '{ organizationName: string; 
+timezone: string; dateFormat: string; 
+fiscalYearStart: string | number; logo?: 
+string | undefined; }' is not assignable to 
+type '{ organizationName: string; logo?: 
+string | undefined; timezone: string; 
+dateFormat: string; fiscalYearStart: number; 
+}'.
+        Types of property 'fiscalYearStart' 
+are incompatible.
+          Type 'string | number' is not 
+assignable to type 'number'.
+            Type 'string' is not assignable 
+to type 'number'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/settings/settings.c
+omponent.ts:227:40:
+[37m      227 Γöé     this.settingsService.up
+dateSettings([32mupdated[37m).subscribe({
+          Γò╡                                 
+        [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2339: Property 'value' does not exist 
+on type 'EventTarget'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:31:105:
+[37m      31 Γöé ...ectedCommittee" (change)=
+"onCommitteeChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:31:105:
+[37m      31 Γöé ...ectedCommittee" (change)=
+"onCommitteeChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2339: Property 'value' does not exist 
+on type 'EventTarget'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:41:103:
+[37m      41 Γöé ...electedAssignee" (change)
+="onAssigneeChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:41:103:
+[37m      41 Γöé ...electedAssignee" (change)
+="onAssigneeChange($event.target.[32mvalue[3
+7m)">
+         Γò╡                                  
+                            [32m~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS7053: Element implicitly has an 'any' 
+type because expression of type 'any' can't 
+be used to index type '{ todo: string; 
+"in-progress": string; review: string; done: 
+string; }'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:72:36:
+[37m      72 Γöé         <h3 
+class="column-title">{{ 
+[32mstatusLabels[status][37m }}</h3>
+         Γò╡                                  
+   [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2339: Property 'onTaskStatusChange' 
+does not exist on type 'TasksComponent'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:131:24:
+[37m      131 Γöé               (change)="[3
+2monTaskStatusChange[37m(task.id || 
+task._id, $...
+          Γò╡                         
+[32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'formGroup' since 
+it isn't a known property of 'form'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:161:12:
+[37m      161 Γöé       <form 
+[32m[formGroup]="taskForm"[37m 
+class="modal-form">
+          Γò╡             
+[32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:227:30:
+[37m      227 Γöé           <h2>{{ 
+selectedTask.[32mtitle[37m }}</h2>
+          Γò╡                               
+[32m~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:228:78:
+[37m      228 Γöé ...riority-badge" [class]="
+getPriorityClass(selectedTask.[32mpriority[3
+7m)">
+          Γò╡                                 
+                         [32m~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:229:45:
+[37m      229 Γöé             {{ getPriorityL
+abel(selectedTask.[32mpriority[37m) }}
+          Γò╡                                 
+             [32m~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:245:42:
+[37m      245 Γöé ...elect 
+[value]="selectedTask.[32mstatus[37m" 
+(change)="onTaskStatusChan...
+          Γò╡                                
+[32m~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2339: Property 'onTaskStatusChange' 
+does not exist on type 'TasksComponent'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:245:60:
+[37m      245 Γöé ...ask.status" (change)="[
+32monTaskStatusChange[37m(selectedTask.id || 
+se...
+          Γò╡                          
+[32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:245:92:
+[37m      245 Γöé 
+...TaskStatusChange(selectedTask.[32mid[37m 
+|| selectedTask._id, $event)"...
+          Γò╡                                 
+ [32m~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:245:111:
+[37m      245 Γöé ...selectedTask.id || 
+selectedTask.[32m_id[37m, $event)" 
+class="form-input">
+          Γò╡                                 
+   [32m~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:254:31:
+[37m      254 Γöé             <p>{{ 
+selectedTask.[32mcommittee[37m }}</p>
+          Γò╡                                
+[32m~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:258:31:
+[37m      258 Γöé ...       <p>{{ 
+selectedTask.[32massignedTo[37m?.name || 
+'Unassigned' }}</p>
+          Γò╡                              
+[32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2339: Property 'name' does not exist on 
+type 'string | User'.
+  Property 'name' does not exist on type 
+'string'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:258:43:
+[37m      258 Γöé ...       <p>{{ 
+selectedTask.assignedTo?.[32mname[37m || 
+'Unassigned' }}</p>
+          Γò╡                                 
+         [32m~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:262:55:
+[37m      262 Γöé             <p [class.overd
+ue]="isOverdue(selectedTask.[32mdueDate[37m)
+">
+          Γò╡                                 
+                       [32m~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:263:41:
+[37m      263 Γöé               {{ 
+formatDate(selectedTask.[32mdueDate[37m) }}
+          Γò╡                                 
+         [32m~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:271:29:
+[37m      271 Γöé           <p>{{ 
+selectedTask.[32mdescription[37m }}</p>
+          Γò╡                              
+[32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2345: Argument of type 'Task | null' is 
+not assignable to parameter of type 'Task'.
+  Type 'null' is not assignable to type 
+'Task'.[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:307:65:
+[37m      307 Γöé ...ndary" (click)="openEdit
+Modal([32mselectedTask[37m); 
+closeDetailPanel()">
+          Γò╡                                 
+ [32m~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:310:72:
+[37m      310 Γöé ...ick)="deleteTask(selecte
+dTask.[32mid[37m!, selectedTask.title); 
+closeD...
+          Γò╡                                 
+ [32m~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mTS2531: Object is possibly 'null'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/admin/tasks/tasks.compone
+nt.html:310:90:
+[37m      310 Γöé ...eTask(selectedTask.id!, 
+selectedTask.[32mtitle[37m); 
+closeDetailPanel()">
+          Γò╡                                 
+        [32m~~~~~[0m
+
+  Error occurs in the template of component 
+TasksComponent.
+
+    src/app/features/admin/tasks/tasks.compone
+nt.ts:16:15:
+[37m      16 Γöé   templateUrl: 
+[32m'./tasks.component.html'[37m,
+         Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
